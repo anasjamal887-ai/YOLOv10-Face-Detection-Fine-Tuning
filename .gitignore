@@ -9,3 +9,5 @@ logs/
 runs/detect_gui/
 *.pt
 !runs/train/exp16/weights/best.pt
+runs/reproduction/
+*.cache

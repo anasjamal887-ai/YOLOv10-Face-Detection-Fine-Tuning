@@ -1,0 +1,8 @@
+# Single-class face detection dataset
+# Pass this YAML to Ultralytics by absolute filename. Its directory is the root.
+train: datasets/images/train
+val: datasets/images/val
+test: datasets/images/test
+
+nc: 1
+names: [face]

@@ -1,0 +1,14 @@
+{
+  "run": "exp16",
+  "weights": "runs/train/exp16/weights/best.pt",
+  "weights_sha256": "68d16f29b9a75401de9fdcbaee82b1dd29630ce7b5ca773ca4dca0b51223916b",
+  "images": 374,
+  "device": "cpu",
+  "image_size": 640,
+  "batch": 8,
+  "split": "test",
+  "precision": 0.9919595811003035,
+  "recall": 0.9896127296386235,
+  "map50": 0.9949197860962568,
+  "map50_95": 0.8692847618125533
+}
