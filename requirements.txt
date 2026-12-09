@@ -1,0 +1,17 @@
+torch==2.0.1
+torchvision==0.15.2
+numpy==1.26.4
+PyQt5==5.15.11
+opencv-python==4.9.0.80
+Pillow==10.4.0
+PyYAML==6.0.1
+requests==2.34.2
+scipy==1.13.0
+matplotlib==3.10.9
+tqdm==4.68.1
+psutil==5.9.8
+py-cpuinfo==9.0.0
+pandas==2.3.3
+seaborn==0.13.2
+huggingface-hub==0.23.2
+safetensors==0.4.3
